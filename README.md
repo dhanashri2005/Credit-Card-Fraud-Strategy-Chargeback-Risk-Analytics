@@ -71,7 +71,4 @@ Follow `powerbi/dashboard_guide.md` to import `outputs/scored_transactions.csv` 
 - Thresholds require business validation: higher recall can increase false positives and customer friction.
 - “Chargeback” is represented by a synthetic label/proxy; it is not a real network chargeback outcome.
 
-## Suggested resume wording (after running and verifying)
-“Built a SQL/Python fraud-risk analytics project on 284K synthetic card transactions; evaluated classification thresholds using recall, precision, and false-positive rate, and created Power BI-ready KPI exports for fraud exposure and risk-tier analysis.”
 
-If your actual test results support it, add the exact recall/precision values from `outputs/model_metrics.json`. Do not claim 90%+ recall unless the generated results show that—and clearly describe the data as synthetic in interviews.
